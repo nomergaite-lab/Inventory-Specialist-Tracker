@@ -1,0 +1,21 @@
+body { font-family: Arial; background:#f4f6f9; padding:20px }
+h1 { text-align:center }
+
+.dashboard, .filters {
+    display:flex; gap:10px; justify-content:center; margin-bottom:15px
+}
+.dashboard div {
+    background:#fff; padding:10px 15px; border-radius:6px
+}
+
+.form {
+    display:grid; grid-template-columns:repeat(2,1fr);
+    gap:8px; background:#fff; padding:15px; border-radius:8px
+}
+.form textarea, .form button { grid-column:span 2 }
+
+table { width:100%; background:#fff; margin-top:20px; border-collapse:collapse }
+th, td { border:1px solid #ddd; padding:8px; font-size:13px }
+th { background:#eee }
+
+button { cursor:pointer }

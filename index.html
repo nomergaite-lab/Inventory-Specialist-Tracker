@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Task Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>📋 Task Tracker</h1>
+
+<!-- DASHBOARD -->
+<div class="dashboard">
+    <div>Total: <span id="totalCount">0</span></div>
+    <div>Pending: <span id="pendingCount">0</span></div>
+    <div>In Progress: <span id="progressCount">0</span></div>
+    <div>Completed: <span id="completedCount">0</span></div>
+</div>
+
+<!-- FILTERS -->
+<div class="filters">
+    <input id="searchInput" placeholder="Search...">
+    <select id="statusFilter">
+        <option value="">All Status</option>
+        <option>Pending</option>
+        <option>In Progress</option>
+        <option>Completed</option>
+    </select>
+    <select id="priorityFilter">
+        <option value="">All Priority</option>
+        <option>Low</option>
+        <option>Medium</option>
+        <option>High</option>
+    </select>
+    <button onclick="exportCSV()">Export Excel</button>
+</div>
+
+<!-- FORM -->
+<div class="form">
+<input id="taskName" placeholder="Task Name">
+<input id="account" placeholder="Account">
+<input id="requestedBy" placeholder="Requested By">
+<textarea id="description" placeholder="Description"></textarea>
+<input id="orderNo" placeholder="Order / Purchase #">
+<input id="valueSell" placeholder="Total Value Sell">
+<input id="assignedTo" placeholder="Assigned To">
+<input type="date" id="startDate">
+<input type="date" id="dueDate">
+<select id="priority">
+    <option>Low</option><option>Medium</option><option>High</option>
+</select>
+<select id="status">
+    <option>Pending</option><option>In Progress</option><option>Completed</option>
+</select>
+<textarea id="notes" placeholder="Notes"></textarea>
+<button onclick="addTask()">Add Task</button>
+</div>
+
+<!-- TABLE -->
+<table>
+<thead>
+<tr>
+<th>Task</th><th>Account</th><th>Assigned</th>
+<th>Priority</th><th>Status</th><th>Due</th><th>Actions</th>
+</tr>
+</thead>
+<tbody id="taskTable"></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
